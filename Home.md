@@ -16,10 +16,10 @@ Our community members would be interested in learning more about Klaytn via read
 
 In line with our commitment to decentralization, all Klaytn codebase and its documentations are completely open source. Klaytn always welcomes your contribution. Anyone can view, edit, fix its contents and make suggestions by creating pull requests on GitHub repositories.
 
-- Read our [Contribution Guide](https://github.com/Krustuniverse-Klaytn-Group/test-klaytn-docs/blob/master/contributing.md) for a walk-through of the contribution process.
+- Read our [Contribution Guide](https://github.com/klaytn/klaytn-docs/blob/master/CONTRIBUTING.md) for a walk-through of the contribution process.
 - Make sure to sign our [Contributor License Agreement (CLA)](https://cla-assistant.io/klaytn/klaytn-docs) first.
-- Read our [Code of Conducts](https://github.com/Krustuniverse-Klaytn-Group/test-klaytn-docs/blob/master/code-of-conduct.md).
-- [Style Guide](https://github.com/Krustuniverse-Klaytn-Group/test-klaytn-docs/blob/master/style-guide.md).
+- Read our [Code of Conducts](https://github.com/klaytn/klaytn-docs/blob/master/code-of-conduct.md).
+- [Style Guide](https://github.com/klaytn/klaytn-docs/blob/master/style-guide.md).
 
 ## License
 
