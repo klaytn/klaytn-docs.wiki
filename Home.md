@@ -1,6 +1,6 @@
 # Using the Klaytn Docs
 
-[![Gitter](https://badges.gitter.im/klaytn/Test-klaytn-docs.svg)](https://gitter.im/klaytn/Test-klaytn-docs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+[![Gitter](https://badges.gitter.im/klaytn/klaytn-docs.svg)](https://gitter.im/klaytn/klaytn-docs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 ![Klaytn Docs](https://github.com/Krustuniverse-Klaytn-Group/test-klaytn-docs/blob/master/images/klaytn.png)
 
