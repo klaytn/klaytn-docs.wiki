@@ -10,7 +10,7 @@ Klaytn Docs introduces [Klaytn](https://klaytn.foundation/), the blockchain of c
 - How to run a [endpoint node](https://docs.klaytn.com/node/endpoint-node) at Klaytn
 - How to run a [service chain node](https://docs.klaytn.com/node/service-chain) at Klaytn
 
-Our community members would be interested in learning more about Klaytn via reading our [Klaytn 2.0 Light Paper](https://klaytn.foundation/wp-content/uploads/2022/01/Klaytn-2.0_Light-Paper-20220128.pdf).
+Our community members would be interested in learning more about Klaytn via reading our [Klaytn 2.0 Light Paper](https://klaytn.foundation/wp-content/uploads/Lightpaper.pdf).
 
 ## Contributing
 
